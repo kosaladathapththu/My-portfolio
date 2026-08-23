@@ -6174,3 +6174,223 @@ body:not(.light) #projectsGrid .more-projects-card:hover,
   background: #a4fff1 !important;
   box-shadow: 0 12px 34px rgba(88, 242, 220, 0.38) !important;
 }
+
+/* Mobile layout repair: visible Hero portrait and stable Footer stack */
+@media (max-width: 900px) {
+  .hero,
+  body.light .hero,
+  body:not(.light) .hero {
+    min-height: auto !important;
+    padding: calc(6.75rem + var(--safe-top)) 1rem 6.5rem !important;
+    background-position: 62% center !important;
+  }
+
+  .hero .hero-container {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 1.25rem !important;
+    width: min(100%, 620px) !important;
+    margin-inline: auto !important;
+  }
+
+  .hero .hero-content {
+    order: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    max-width: none !important;
+  }
+
+  .hero .hero-label {
+    order: 1 !important;
+    align-self: flex-start !important;
+    margin: 0 0 1rem !important;
+  }
+
+  .hero .hero-content h1 {
+    order: 2 !important;
+    margin: 0 0 0.9rem !important;
+  }
+
+  .hero .hero-content > p {
+    order: 3 !important;
+    margin: 0 0 0.85rem !important;
+  }
+
+  .hero .hero-stats {
+    order: 4 !important;
+    margin: 0.5rem 0 0 !important;
+  }
+
+  .hero .hero-portrait,
+  body.light .hero .hero-portrait,
+  body:not(.light) .hero .hero-portrait {
+    order: 2 !important;
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    width: min(100%, 460px) !important;
+    min-height: 430px !important;
+    height: auto !important;
+    margin: -1rem auto 0 !important;
+    overflow: visible !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  .hero .portrait-stage {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100% !important;
+    height: clamp(410px, 112vw, 540px) !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  .hero .portrait-stage > img {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center bottom !important;
+    filter: drop-shadow(0 24px 30px rgba(0, 0, 0, 0.42)) !important;
+  }
+
+  footer#contact,
+  body.light footer#contact,
+  body:not(.light) footer#contact {
+    min-height: 0 !important;
+    padding: 3.25rem 1.15rem calc(8rem + var(--safe-bottom)) !important;
+    overflow: hidden !important;
+  }
+
+  footer#contact .footer-content,
+  body.light footer#contact .footer-content,
+  body:not(.light) footer#contact .footer-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 2.25rem !important;
+    width: min(100%, 620px) !important;
+    max-width: 620px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  footer#contact .footer-brand {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  footer#contact .footer-title,
+  body.light footer#contact .footer-title,
+  body:not(.light) footer#contact .footer-title {
+    max-width: 100% !important;
+    font-size: clamp(2.65rem, 11.5vw, 4.2rem) !important;
+    line-height: 0.96 !important;
+    letter-spacing: -0.06em !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+
+  footer#contact .footer-brand > p,
+  body.light footer#contact .footer-brand > p,
+  body:not(.light) footer#contact .footer-brand > p {
+    max-width: 100% !important;
+    margin-top: 1.25rem !important;
+    line-height: 1.65 !important;
+  }
+
+  footer#contact .footer-connect {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 1.75rem 0 0 !important;
+    border-left: 0 !important;
+    border-top: 1px solid rgba(45, 72, 62, 0.2) !important;
+  }
+
+  footer#contact .footer-email,
+  body.light footer#contact .footer-email,
+  body:not(.light) footer#contact .footer-email {
+    align-items: center !important;
+    gap: 0.65rem !important;
+    width: 100% !important;
+    font-size: clamp(0.78rem, 3.65vw, 0.96rem) !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+
+  footer#contact .social-links {
+    justify-content: flex-start !important;
+    gap: 0.55rem !important;
+  }
+
+  footer#contact .social-link,
+  body.light footer#contact .social-link,
+  body:not(.light) footer#contact .social-link {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  footer#contact .footer-meta {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 0.55rem !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 1.2rem 0 0 !important;
+  }
+
+  footer#contact .footer-meta p {
+    max-width: 100% !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  footer#contact::after {
+    right: -0.1em !important;
+    bottom: 0.15em !important;
+    font-size: clamp(5rem, 25vw, 8rem) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero,
+  body.light .hero,
+  body:not(.light) .hero {
+    padding-top: calc(6.25rem + var(--safe-top)) !important;
+  }
+
+  .hero .hero-content h1 {
+    font-size: clamp(2.8rem, 14vw, 4.2rem) !important;
+    line-height: 0.9 !important;
+  }
+
+  .hero .hero-portrait,
+  body.light .hero .hero-portrait,
+  body:not(.light) .hero .hero-portrait {
+    min-height: 360px !important;
+    margin-top: -0.5rem !important;
+  }
+
+  .hero .portrait-stage {
+    height: clamp(360px, 118vw, 480px) !important;
+  }
+
+  footer#contact .footer-eyebrow {
+    margin-bottom: 1rem !important;
+    letter-spacing: 0.12em !important;
+  }
+
+  footer#contact .footer-title,
+  body.light footer#contact .footer-title,
+  body:not(.light) footer#contact .footer-title {
+    font-size: clamp(2.45rem, 12.5vw, 3.5rem) !important;
+  }
+}
