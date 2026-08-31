@@ -191,7 +191,7 @@
 }
 @keyframes matchedBounce {
   45% {
-    transform: rotateY(180deg) translateY(-7px) scale(1.04);
+    transform: translateY(-7px) scale(1.04);
   }
 }
 @keyframes memoryConfetti {

@@ -84,12 +84,11 @@
   background: transparent;
   cursor: pointer;
   transform-style: preserve-3d;
-  transition: transform 0.5s cubic-bezier(0.2, 0.75, 0.2, 1);
   padding: 0;
 }
 .memory-card.flipped,
 .memory-card.matched {
-  transform: rotateY(180deg);
+  transform: none;
 }
 .memory-face {
   position: absolute;
@@ -100,8 +99,10 @@
   border-radius: 17px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   overflow: hidden;
+  transition: transform 0.5s cubic-bezier(0.2, 0.75, 0.2, 1);
 }
 .memory-back {
+  transform: rotateY(0deg);
   background:
     radial-gradient(
       circle at 50% 20%,
@@ -129,6 +130,14 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+.memory-card.flipped .memory-back,
+.memory-card.matched .memory-back {
+  transform: rotateY(-180deg);
+}
+.memory-card.flipped .memory-front,
+.memory-card.matched .memory-front {
+  transform: rotateY(0deg);
 }
 .memory-front i {
   font-size: 1.55rem;
@@ -239,7 +248,8 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .memory-card {
+  .memory-card,
+  .memory-face {
     transition: none;
   }
   .memory-win {
