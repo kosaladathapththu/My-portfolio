@@ -71,10 +71,8 @@
     timer = null;
     message.textContent = `Matched all technologies in ${moves} moves and ${seconds} seconds.`;
     shell.classList.add("memory-win");
-    if (
-      !savedBest ||
-      moves < Number(localStorage.getItem(bestKey) || Infinity)
-    ) {
+    const currentBest = Number(localStorage.getItem(bestKey)) || Infinity;
+    if (moves < currentBest) {
       localStorage.setItem(bestKey, String(moves));
       bestEl.textContent = `${moves} moves`;
       message.textContent = `New best! Completed in ${moves} moves and ${seconds} seconds.`;
