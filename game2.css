@@ -129,7 +129,10 @@
   color: #fff;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
   gap: 8px;
+  text-align: center;
 }
 .memory-card.flipped .memory-back,
 .memory-card.matched .memory-back {
