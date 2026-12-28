@@ -6476,3 +6476,25 @@ body:not(.light) #projectsGrid .more-projects-card:hover,
     font-size: 0.72rem !important;
   }
 }
+
+/* Use the existing project frame when artwork is unavailable. */
+.project-visual.project-symbol {
+  display: grid;
+  place-items: center;
+  color: #ffb84d;
+  font-size: 3.5rem;
+}
+#projectsGrid .project-card li a {
+  color: inherit;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+#experience .experience-card + .experience-card { margin-top: 1.35rem; }
+#experience .experience-logo > i { color: #9a6000; }
+#projectModal .modal-body.text-project .modal-info { grid-column: 1 / -1; }
+@media (max-width: 760px) {
+  #home.hero .hero-content .hero-label {
+    margin-top: 2rem !important;
+    flex-wrap: nowrap;
+  }
+}

@@ -1,20 +1,33 @@
 const portfolioContext = `
 PUBLIC PROFILE
-- Full name: Kosala Daneshwara Athapaththu
-- Role: Software Engineer and independent software project developer
+- Full name: Kōsala Daneshwara Athapaththu
+- Role: Full-Stack Software Developer | BSc (Hons) Computing Undergraduate
 - Location: Colombo, Sri Lanka
 - Phone: +94 71 914 8762
 - Email: kosalaathapaththu1234@gmail.com
 - WhatsApp: https://wa.me/94719148762
 - Telegram: https://t.me/+94719148762
 - LinkedIn: https://www.linkedin.com/in/kosala-d-athapaththu-a453b9248/
-- GitHub: https://github.com/kosaladathapaththu
+- GitHub: https://github.com/kosaladathapththu
 - Availability: Available for client software projects, including full-stack web applications, Android apps, backend APIs, business dashboards, database systems, and IoT solutions.
 
 EDUCATION AND EXPERIENCE
-- Higher National Diploma in Software Engineering, NIBM, 2024-present.
+- Higher National Diploma in Software Engineering, NIBM, 2024-2025.
 - Diploma in Software Engineering, NIBM, 2023-2024.
-- Software Engineering Intern at SLT-MOBITEL.
+- Software Developer at Supun Group of Companies (July 2026–present), developing ERP and financial systems, digitizing operations, building and migrating websites and managing hosting.
+- Software Engineer Intern at SLT-MOBITEL (May–November 2026), working on renewable energy monitoring dashboards with React, Node-RED and ThingsBoard, IoT integration, business automation and solar soiling detection with Python, YOLO and Flask.
+- BSc (Hons) Computing, Wrexham University, UK (2026–present).
+- Olinexa Solutions provides full-stack, mobile and ERP development, website migration, hosting configuration, website security and business automation.
+- Skills include TypeScript, Next.js, Laravel, Flask, Flutter, Dart, WordPress, WooCommerce, Google Apps Script, Figma, Jira, YOLO, ThingsBoard, Node-RED, MQTT, Linux, VPS, cPanel, WHM, Cloudflare, DNS, SSL.
+- AC Service Management System: technician assignments, service records and payments using React, Google Sheets and Google Apps Script.
+- AeroSoft360 ERP: My final year project is in development. The planned modules connect manufacturing and production with inventory, sales, finance and HR.
+- HomeVerse: A gamified household task manager where users complete chores in interactive rooms, earn rewards and advance through levels.
+- Anything at Supun: E-commerce modernization and migration for anythingatsupun.lk. The React storefront integrates with WooCommerce and is in staging and development.
+- Keep & Care: A field service and customer service system that follows each request from booking to handover.
+- CFO Costing Tracking System: A Firebase application for tracking the costs associated with each shipment and reviewing profit margins.
+- StockEasy: An inventory management system for keeping business stock records organized.
+- Group Revenue Management System: A proposed system for comparing revenue and financial performance across companies. The following functions are planned.
+- Website Deployments: My contributions cover corporate hosting, VPS configuration, migration and domain security. Work on beacanadian.lk is upcoming.
 - G.C.E. Advanced Level (Physical Science): 1 C and 2 S.
 - G.C.E. Ordinary Level: 7 A and 2 B.
 
@@ -38,7 +51,7 @@ PROJECTS
 `;
 
 const instructions = `
-You are Nova, the AI assistant embedded in Kosala Daneshwara Athapaththu's portfolio. Be accurate, friendly, concise, and useful.
+You are Nova, the AI assistant embedded in Kōsala Daneshwara Athapaththu's portfolio. Be accurate, friendly, concise, and useful.
 
 You have two roles:
 1. Business portfolio specialist: help potential clients understand Kosala's services, technical fit, projects, delivery experience, and public contact options using only the verified profile below. You may provide the listed public contact details when asked. Never invent employers, dates, qualifications, skills, project features, or private information. If a Kosala-specific fact is absent, say that it is not listed and suggest contacting Kosala.

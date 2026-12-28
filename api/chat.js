@@ -1,4 +1,19 @@
-const context = `Kosala Daneshwara provides software project development services across web,
+const context = `Kōsala Daneshwara Athapaththu — Full-Stack Software Developer | BSc (Hons) Computing Undergraduate.
+Software Developer at Supun Group of Companies (July 2026–present), developing ERP and financial systems, digitizing operations, building and migrating websites and managing hosting.
+- Software Engineer Intern at SLT-MOBITEL (May–November 2026), working on renewable energy monitoring dashboards with React, Node-RED and ThingsBoard, IoT integration, business automation and solar soiling detection with Python, YOLO and Flask.
+- BSc (Hons) Computing, Wrexham University, UK (2026–present).
+- Olinexa Solutions provides full-stack, mobile and ERP development, website migration, hosting configuration, website security and business automation.
+- Skills include TypeScript, Next.js, Laravel, Flask, Flutter, Dart, WordPress, WooCommerce, Google Apps Script, Figma, Jira, YOLO, ThingsBoard, Node-RED, MQTT, Linux, VPS, cPanel, WHM, Cloudflare, DNS, SSL.
+- AC Service Management System: technician assignments, service records and payments using React, Google Sheets and Google Apps Script.
+- AeroSoft360 ERP: My final year project is in development. The planned modules connect manufacturing and production with inventory, sales, finance and HR.
+- HomeVerse: A gamified household task manager where users complete chores in interactive rooms, earn rewards and advance through levels.
+- Anything at Supun: E-commerce modernization and migration for anythingatsupun.lk. The React storefront integrates with WooCommerce and is in staging and development.
+- Keep & Care: A field service and customer service system that follows each request from booking to handover.
+- CFO Costing Tracking System: A Firebase application for tracking the costs associated with each shipment and reviewing profit margins.
+- StockEasy: An inventory management system for keeping business stock records organized.
+- Group Revenue Management System: A proposed system for comparing revenue and financial performance across companies. The following functions are planned.
+- Website Deployments: My contributions cover corporate hosting, VPS configuration, migration and domain security. Work on beacanadian.lk is upcoming.
+Kōsala provides software project development services across web,
 mobile, database, IoT, and desktop development. Projects include a Personal
 Financial Management System (PHP, Oracle, SQLite, PL/SQL), Hotel Management
 System (Spring Boot, React, MySQL, microservices), Hostel Management System,
