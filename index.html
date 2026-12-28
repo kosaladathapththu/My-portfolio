@@ -3468,7 +3468,8 @@
           <div
             class="project-card"
             data-title="AeroSoft360 ERP"
-            data-icon="industry"
+            data-img="project-art/aerosoft360.webp"
+            data-illustration="true"
             data-desc="My final year project is in development. The planned modules connect manufacturing and production with inventory, sales, finance and HR."
             data-tech="Final year project, Manufacturing, ERP"
           >
@@ -3488,7 +3489,8 @@
           <div
             class="project-card"
             data-title="HomeVerse"
-            data-icon="house"
+            data-img="project-art/homeverse.webp"
+            data-illustration="true"
             data-desc="A gamified household task manager where users complete chores in interactive rooms, earn rewards and advance through levels."
             data-tech="Flutter, Dart"
           >
@@ -3505,7 +3507,8 @@
           <div
             class="project-card"
             data-title="Anything at Supun"
-            data-icon="cart-shopping"
+            data-img="project-art/anything-at-supun.webp"
+            data-illustration="true"
             data-desc="E-commerce modernization and migration for anythingatsupun.lk. The React storefront integrates with WooCommerce and is in staging and development."
             data-tech="React, WooCommerce, REST API"
           >
@@ -3527,7 +3530,8 @@
           <div
             class="project-card"
             data-title="Keep &amp; Care"
-            data-icon="screwdriver-wrench"
+            data-img="project-art/keep-and-care.webp"
+            data-illustration="true"
             data-desc="A field service and customer service system that follows each request from booking to handover."
             data-tech="Field service, Customer service"
           >
@@ -3544,7 +3548,8 @@
           <div
             class="project-card"
             data-title="CFO Costing Tracking System"
-            data-icon="calculator"
+            data-img="project-art/cfo-costing.webp"
+            data-illustration="true"
             data-desc="A Firebase application for tracking the costs associated with each shipment and reviewing profit margins."
             data-tech="Firebase, Shipment costing"
           >
@@ -3561,7 +3566,8 @@
           <div
             class="project-card"
             data-title="StockEasy"
-            data-icon="boxes-stacked"
+            data-img="project-art/stockeasy.webp"
+            data-illustration="true"
             data-desc="An inventory management system for keeping business stock records organized."
             data-tech="Inventory management"
           >
@@ -3577,7 +3583,8 @@
           <div
             class="project-card"
             data-title="Group Revenue Management System"
-            data-icon="chart-line"
+            data-img="project-art/group-revenue.webp"
+            data-illustration="true"
             data-desc="A proposed system for comparing revenue and financial performance across companies. The following functions are planned."
             data-tech="Financial reporting, Intercompany accounting"
           >
@@ -3597,7 +3604,8 @@
           <div
             class="project-card"
             data-title="Website Deployments"
-            data-icon="globe"
+            data-img="project-art/website-deployments.webp"
+            data-illustration="true"
             data-desc="My contributions cover corporate hosting, VPS configuration, migration and domain security. Work on beacanadian.lk is upcoming."
             data-tech="VPS, Hosting, DNS, SSL"
           >
@@ -4510,7 +4518,7 @@
         </div>
         <div class="modal-body">
           <div class="modal-img">
-            <img id="modalImg" alt="Project Screenshot" />
+            <img id="modalImg" alt="Project visual" />
           </div>
           <div class="modal-info">
             <p id="modalDesc"></p>
@@ -4667,11 +4675,13 @@
         modalTitle.innerHTML =
           '<i class="fas fa-image"></i> ' + (card.dataset.title || "Project");
         const projectImage = card.dataset.img || "";
+        modalImg.alt = card.dataset.title + (card.dataset.illustration ? " concept illustration" : " visual");
         if (projectImage) modalImg.src = projectImage;
         else modalImg.removeAttribute("src");
         modalImg.parentElement.parentElement.classList.toggle("text-project", !projectImage);
         modalImg.parentElement.style.display = projectImage ? "" : "none";
-        modalDesc.textContent = card.dataset.desc || "";
+        modalDesc.textContent = (card.dataset.desc || "") +
+          (card.dataset.illustration ? " (Concept illustration.)" : "");
         modalBadges.innerHTML = "";
         (card.dataset.tech || "")
           .split(",")
