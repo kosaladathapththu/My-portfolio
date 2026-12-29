@@ -479,7 +479,7 @@ body.light .about-explainer {
       rgba(4, 8, 14, 0.45) 62%,
       rgba(4, 8, 14, 0.13) 100%
     ),
-    url("hero-background-v2.png") !important;
+    url("hero-background-v2.webp") !important;
   background-size: cover !important;
   background-repeat: no-repeat !important;
   background-position: center center !important;
@@ -513,7 +513,7 @@ body.light .hero {
       rgba(8, 13, 21, 0.36) 67%,
       rgba(8, 13, 21, 0.08) 100%
     ),
-    url("hero-background-v2.png") !important;
+    url("hero-background-v2.webp") !important;
 }
 @media (max-width: 900px) {
   .hero {
@@ -526,7 +526,7 @@ body.light .hero {
         rgba(4, 8, 14, 0.84) 48%,
         rgba(4, 8, 14, 0.38) 100%
       ),
-      url("hero-background-v2.png") !important;
+      url("hero-background-v2.webp") !important;
   }
   .hero .hero-container {
     display: flex !important;
@@ -564,7 +564,7 @@ body.light .hero {
         rgba(4, 8, 14, 0.76) 42%,
         rgba(4, 8, 14, 0.95) 100%
       ),
-      url("hero-background-v2.png") !important;
+      url("hero-background-v2.webp") !important;
   }
   .hero-content h1,
   .hero-content > p {
@@ -1151,7 +1151,7 @@ body.light .contact-flow span b {
   position: absolute;
   inset: 0;
   z-index: -2;
-  background-image: url("explaining-software-v1.png");
+  background-image: url("explaining-software-v1.webp");
   background-size: min(76vw, 1100px) auto;
   background-position: right -2rem top 7rem;
   background-repeat: no-repeat;
@@ -1533,7 +1533,7 @@ section[id] {
       rgba(245, 247, 252, 0.02) 35%,
       rgba(245, 247, 252, 0.12) 100%
     ),
-    url("me-explaining.png");
+    url("me-explaining.webp");
   background-repeat: no-repeat;
   background-position: center 12%;
   background-size: cover;
@@ -1598,7 +1598,7 @@ body:not(.light) #contactFormSection::before {
       rgba(10, 16, 28, 0.05) 40%,
       rgba(10, 16, 28, 0.18) 100%
     ),
-    url("me-explaining.png");
+    url("me-explaining.webp");
 }
 body:not(.light) #contactFormSection::after {
   background: linear-gradient(transparent, #0a101c 78%);
@@ -1698,7 +1698,7 @@ body.menu-open {
   top: 0 !important;
   width: 52% !important;
   height: 100% !important;
-  background-image: url("me-explaining.png") !important;
+  background-image: url("me-explaining.webp") !important;
   background-size: cover !important;
   background-position: center 10% !important;
   mask-image: none !important;
@@ -2035,7 +2035,7 @@ body:not(.light) #skills::before {
   position: absolute !important;
   inset: 0 !important;
   z-index: -2 !important;
-  background-image: url("explaining-software-v1.png") !important;
+  background-image: url("explaining-software-v1.webp") !important;
   background-repeat: no-repeat !important;
   background-size: min(70vw, 1080px) auto !important;
   background-position: right -2rem top 5rem !important;
@@ -2258,7 +2258,7 @@ body.light #skills {
   color: #172033 !important;
 }
 body.light #skills::before {
-  background-image: url("explaining-software-v1.png") !important;
+  background-image: url("explaining-software-v1.webp") !important;
   background-size: min(66vw, 980px) auto !important;
   background-position: right 1rem top 5.5rem !important;
   opacity: 0.3 !important;
@@ -2416,7 +2416,7 @@ body:not(.light) #skills .section-header {
       rgba(249, 251, 254, 0.25) 70%,
       rgba(249, 251, 254, 0.05) 100%
     ),
-    url("explaining-software-v1.png") !important;
+    url("explaining-software-v1.webp") !important;
   background-repeat: no-repeat !important;
   background-size: cover !important;
   background-position: center 40% !important;
@@ -2545,7 +2545,7 @@ body:not(.light) #skills .section-header {
       rgba(7, 15, 27, 0.25) 72%,
       rgba(7, 15, 27, 0.08) 100%
     ),
-    url("explaining-software-v1.png") !important;
+    url("explaining-software-v1.webp") !important;
 }
 body:not(.light) #skills .section-header h2 {
   color: #fff !important;
@@ -2638,7 +2638,7 @@ body:not(.light) #skills::before {
   position: absolute !important;
   inset: 0 !important;
   z-index: -2 !important;
-  background-image: url("explaining-software-v1.png") !important;
+  background-image: url("explaining-software-v1.webp") !important;
   background-repeat: no-repeat !important;
   background-size: auto 100% !important;
   background-position: right center !important;
@@ -6411,7 +6411,7 @@ body:not(.light) #projectsGrid .more-projects-card:hover,
         rgba(4, 8, 14, 0.78) 48%,
         rgba(4, 8, 14, 0.25) 100%
       ),
-      url("hero-background-v2.png") !important;
+      url("hero-background-v2.webp") !important;
   }
 
   .hero .hero-container {
@@ -6457,7 +6457,7 @@ body:not(.light) #projectsGrid .more-projects-card:hover,
         rgba(4, 8, 14, 0.93) 100%
       ),
       linear-gradient(90deg, rgba(4, 8, 14, 0.72) 0%, rgba(4, 8, 14, 0.3) 100%),
-      url("hero-background-v2.png") !important;
+      url("hero-background-v2.webp") !important;
   }
 
   .hero .hero-container {
@@ -6514,4 +6514,27 @@ body:not(.light) #projectsGrid .more-projects-card:hover,
   height: auto;
   margin-top: 12px;
   border-radius: 8px;
+}
+
+/* Keep the video layer viewport-sized even when the gallery spans many screens. */
+#projects, #projects .section-video-bg {
+  overflow: clip !important;
+}
+#projects .section-video-bg video {
+  position: sticky;
+  top: 0;
+  height: 100vh !important;
+  height: 100lvh !important;
+  transform: none !important;
+}
+body:is(.light, :not(.light)) #projects #projectsGrid > :is(.project-card, .more-projects-card) {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  will-change: auto !important;
+}
+
+/* Keep the document as the sole scroll container outside dialogs. */
+html body:not(.menu-open):not(.ai-open) {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
 }
